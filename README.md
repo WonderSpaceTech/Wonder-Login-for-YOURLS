@@ -5,6 +5,10 @@ allowlists and blocklists, plus optional TOTP two-factor authentication.
 
 Version **1.0** · maintained by [Wonder](https://github.com/WonderSpaceTech/Wonder-Login-for-YOURLS) · [MIT License](LICENSE)
 
+## Screenshot / 界面截图
+
+![Wonder Login for YOURLS security settings / Wonder Login for YOURLS 安全设置界面](example.png)
+
 ## Features
 
 - Records successful and failed username/password authentication attempts from
