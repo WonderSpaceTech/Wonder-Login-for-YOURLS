@@ -1,0 +1,6 @@
+*.php text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.po text eol=lf
+*.pot text eol=lf
+*.mo binary

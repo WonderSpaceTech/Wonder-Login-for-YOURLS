@@ -1,0 +1,440 @@
+# Русский translations for Wonder Login for YOURLS.
+# Copyright (C) 2026 Wonder
+# This file is distributed under the MIT license.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Wonder Login for YOURLS 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/WonderSpaceTech/Wonder-Login-for-YOURLS/issues\n"
+"POT-Creation-Date: 2026-08-26 00:00+0000\n"
+"PO-Revision-Date: 2026-08-26 00:00+0000\n"
+"Last-Translator: Wonder\n"
+"Language-Team: WonderSpaceTech\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: wonder-login-for-yourls\n"
+
+#: includes/auth.php:151 includes/auth.php:166
+#, php-format
+msgid "%d failed login attempts"
+msgstr "%d неудачных попыток входа"
+
+#: includes/admin.php:141
+msgid "A temporary secret was generated. Verify it within 10 minutes. TOTP remains disabled until verification succeeds."
+msgstr "Создан временный секрет. Подтвердите его в течение 10 минут. TOTP останется отключённым до успешной проверки."
+
+#: includes/admin.php:395
+msgid "Actions"
+msgstr "Действия"
+
+#: includes/admin.php:281
+msgid "Add lock"
+msgstr "Добавить блокировку"
+
+#: includes/admin.php:440 includes/admin.php:448
+msgid "All"
+msgstr "Все"
+
+#: includes/admin.php:489
+msgid "All logs"
+msgstr "Все записи журнала"
+
+#: includes/admin.php:217
+msgid "All times are recorded in UTC. An allowlist bypasses only blocklists and locks of the same type; TOTP is always enforced."
+msgstr "Всё время фиксируется в UTC. Список разрешений обходит только списки блокировки и блокировки того же типа; проверка TOTP выполняется всегда."
+
+#: includes/auth.php:16
+msgid "Authentication or recovery code (required when TOTP is enabled)"
+msgstr "Код аутентификации или восстановления (обязателен, если включён TOTP)"
+
+#: includes/admin.php:237
+msgid "Automatic lockout and logging policy"
+msgstr "Политика автоматической блокировки и журналирования"
+
+#: includes/admin.php:256
+msgid "Automatically lock IP addresses"
+msgstr "Автоматически блокировать IP-адреса"
+
+#: includes/admin.php:258
+msgid "Automatically lock users"
+msgstr "Автоматически блокировать пользователей"
+
+#: includes/admin.php:139
+msgid "Could not create a TOTP secret. Confirm that the user exists and PHP supports Sodium or OpenSSL."
+msgstr "Не удалось создать секрет TOTP. Убедитесь, что пользователь существует и PHP поддерживает Sodium или OpenSSL."
+
+#: includes/admin.php:284
+msgid "Current locks"
+msgstr "Текущие блокировки"
+
+#: includes/admin.php:359
+msgid "Current six-digit code"
+msgstr "Текущий шестизначный код"
+
+#: includes/admin.php:490
+msgid "Delete"
+msgstr "Удалить"
+
+#: includes/admin.php:487
+msgid "Delete the selected logs? This cannot be undone."
+msgstr "Удалить выбранные записи журнала? Это действие нельзя отменить."
+
+#: includes/admin.php:132
+#, php-format
+msgid "Deleted %d log entries older than the retention period."
+msgstr "Удалено записей старше срока хранения: %d."
+
+#: includes/admin.php:125
+#, php-format
+msgid "Deleted %d login log entries."
+msgstr "Удалено записей журнала входа: %d."
+
+#: includes/admin.php:245
+msgid "Detection window (minutes)"
+msgstr "Окно обнаружения (минуты)"
+
+#: includes/admin.php:410
+msgid "Disable TOTP"
+msgstr "Отключить TOTP"
+
+#: includes/admin.php:408
+msgid "Disable TOTP for this user?"
+msgstr "Отключить TOTP для этого пользователя?"
+
+#: includes/admin.php:230
+msgid "Each recovery code can be used once. Store them in a password manager or another secure offline location."
+msgstr "Каждый код восстановления можно использовать только один раз. Храните их в менеджере паролей или другом безопасном автономном месте."
+
+#: includes/admin.php:395
+msgid "Enabled at (UTC)"
+msgstr "Включено (UTC)"
+
+#: includes/admin.php:350
+msgid "Enter the secret below, or open the link on a device that supports otpauth links."
+msgstr "Введите секрет ниже или откройте ссылку на устройстве, поддерживающем ссылки otpauth."
+
+#: includes/admin.php:287
+msgid "Expires"
+msgstr "Истекает"
+
+#: includes/admin.php:466
+msgid "Failed"
+msgstr "Ошибка"
+
+#: includes/admin.php:489
+msgid "Failed logs"
+msgstr "Журнал ошибок"
+
+#: includes/admin.php:441
+msgid "Failed only"
+msgstr "Только ошибки"
+
+#: includes/admin.php:242
+msgid "Failed-attempt threshold"
+msgstr "Порог неудачных попыток"
+
+#: includes/admin.php:454
+msgid "Filter"
+msgstr "Фильтр"
+
+#: includes/admin.php:452
+msgid "From date"
+msgstr "Начальная дата"
+
+#: includes/admin.php:389
+msgid "Generate or replace TOTP secret"
+msgstr "Создать или заменить секрет TOTP"
+
+#: includes/admin.php:349
+msgid "In your authenticator, choose manual key entry and select the time-based type."
+msgstr "В приложении-аутентификаторе выберите ручной ввод ключа и тип, основанный на времени."
+
+#: includes/admin.php:101
+msgid "Invalid lock target. Manual IP locks accept one address only."
+msgstr "Недопустимая цель блокировки. Для ручной блокировки IP можно указать только один адрес."
+
+#: includes/core.php:641
+msgid "Invalid TOTP or recovery code"
+msgstr "Недопустимый код TOTP или восстановления"
+
+#: includes/core.php:639
+msgid "Invalid username or password"
+msgstr "Неверное имя пользователя или пароль"
+
+#: includes/admin.php:446
+msgid "IP (exact)"
+msgstr "IP (точное совпадение)"
+
+#: includes/core.php:643
+msgid "IP address is blocklisted"
+msgstr "IP-адрес находится в списке блокировки"
+
+#: includes/core.php:645
+msgid "IP address is locked"
+msgstr "IP-адрес заблокирован"
+
+#: includes/admin.php:263
+msgid "IP allowlist (CIDR supported)"
+msgstr "Список разрешённых IP (поддерживается CIDR)"
+
+#: includes/admin.php:262
+msgid "IP blocklist (CIDR supported)"
+msgstr "Список блокируемых IP (поддерживается CIDR)"
+
+#: includes/admin.php:248
+msgid "Lock duration (minutes)"
+msgstr "Длительность блокировки (минуты)"
+
+#: includes/admin.php:115
+msgid "Lock removed."
+msgstr "Блокировка снята."
+
+#: includes/admin.php:251
+msgid "Log retention (days)"
+msgstr "Хранение журнала (дни)"
+
+#: includes/admin.php:435
+msgid "Login log"
+msgstr "Журнал входа"
+
+#: plugin.php:39
+msgid "Login Security"
+msgstr "Безопасность входа"
+
+#: includes/core.php:638
+msgid "Login successful"
+msgstr "Вход выполнен успешно"
+
+#: includes/admin.php:272
+msgid "Manual lock"
+msgstr "Ручная блокировка"
+
+#: includes/admin.php:108
+msgid "Manual lock added."
+msgstr "Ручная блокировка добавлена."
+
+#: includes/admin.php:107
+msgid "Manually locked by an administrator"
+msgstr "Заблокировано администратором вручную"
+
+#: includes/admin.php:460
+msgid "Method"
+msgstr "Метод"
+
+#: includes/admin.php:280
+msgid "Minutes (0 = permanent)"
+msgstr "Минуты (0 = бессрочно)"
+
+#: includes/core.php:640
+msgid "Missing TOTP or recovery code"
+msgstr "Отсутствует код TOTP или восстановления"
+
+#: includes/admin.php:482
+msgid "Next"
+msgstr "Далее"
+
+#: includes/admin.php:290
+msgid "No active locks."
+msgstr "Нет активных блокировок."
+
+#: includes/admin.php:379
+msgid "No configurable YOURLS users were found."
+msgstr "Настраиваемые пользователи YOURLS не найдены."
+
+#: includes/admin.php:462
+msgid "No matching log entries."
+msgstr "Подходящие записи журнала не найдены."
+
+#: includes/admin.php:332
+msgid "One entry per line"
+msgstr "По одному значению в строке"
+
+#: includes/admin.php:229
+msgid "One-time recovery codes (shown only now)"
+msgstr "Одноразовые коды восстановления (показываются только сейчас)"
+
+#: includes/admin.php:354
+msgid "Open the otpauth link in an authenticator"
+msgstr "Открыть ссылку otpauth в приложении-аутентификаторе"
+
+#: includes/admin.php:481
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "Страница %1$d из %2$d"
+
+#: includes/admin.php:297
+msgid "Permanent"
+msgstr "Бессрочно"
+
+#: includes/admin.php:480
+msgid "Previous"
+msgstr "Назад"
+
+#: includes/admin.php:447 includes/admin.php:460
+msgid "Reason"
+msgstr "Причина"
+
+#: includes/admin.php:169
+msgid "Recovery codes regenerated. All previous recovery codes are now invalid."
+msgstr "Коды восстановления созданы заново. Все предыдущие коды теперь недействительны."
+
+#: includes/admin.php:395
+msgid "Recovery codes remaining"
+msgstr "Оставшиеся коды восстановления"
+
+#: includes/admin.php:455
+msgid "Reset"
+msgstr "Сбросить"
+
+#: includes/admin.php:406
+msgid "Reset recovery codes"
+msgstr "Сбросить коды восстановления"
+
+#: includes/admin.php:438 includes/admin.php:460
+msgid "Result"
+msgstr "Результат"
+
+#: includes/admin.php:494
+msgid "Run retention cleanup now"
+msgstr "Запустить очистку по сроку хранения сейчас"
+
+#: includes/admin.php:267
+msgid "Save security settings"
+msgstr "Сохранить настройки безопасности"
+
+#: includes/admin.php:353
+msgid "Secret:"
+msgstr "Секрет:"
+
+#: includes/admin.php:94
+msgid "Security settings saved."
+msgstr "Настройки безопасности сохранены."
+
+#: includes/admin.php:73
+#, php-format
+msgid "Settings were not saved. Invalid IP/CIDR entries: %s"
+msgstr "Настройки не сохранены. Недопустимые значения IP/CIDR: %s"
+
+#: includes/admin.php:287
+msgid "Source"
+msgstr "Источник"
+
+#: includes/admin.php:351
+msgid "Submit the current six-digit code shown by the authenticator."
+msgstr "Отправьте текущий шестизначный код из приложения-аутентификатора."
+
+#: includes/admin.php:466
+msgid "Success"
+msgstr "Успешно"
+
+#: includes/admin.php:489
+msgid "Successful logs"
+msgstr "Журнал успешных входов"
+
+#: includes/admin.php:442
+msgid "Successful only"
+msgstr "Только успешные"
+
+#: includes/admin.php:279 includes/admin.php:287
+msgid "Target"
+msgstr "Цель"
+
+#: includes/admin.php:149
+msgid "The code is invalid or the temporary secret expired. TOTP was not enabled."
+msgstr "Код недействителен или срок действия временного секрета истёк. TOTP не был включён."
+
+#: includes/admin.php:116
+msgid "The lock does not exist or was already removed."
+msgstr "Блокировка не существует или уже снята."
+
+#: includes/admin.php:460
+msgid "Time (UTC)"
+msgstr "Время (UTC)"
+
+#: includes/admin.php:453
+msgid "To date"
+msgstr "Конечная дата"
+
+#: includes/admin.php:377
+msgid "TOTP applies only to web username/password login; YOURLS API signature authentication is unchanged. Secrets are encrypted with a key derived from the site Cookie Key."
+msgstr "TOTP применяется только для входа через веб-интерфейс по имени пользователя и паролю; аутентификация по подписи API YOURLS не изменяется. Секреты шифруются ключом, производным от Cookie Key сайта."
+
+#: includes/core.php:642
+msgid "TOTP code already used"
+msgstr "Код TOTP уже использован"
+
+#: includes/admin.php:159
+msgid "TOTP disabled for this user."
+msgstr "TOTP отключён для этого пользователя."
+
+#: includes/admin.php:151
+msgid "TOTP enabled. Save the recovery codes below in a secure offline location now."
+msgstr "TOTP включён. Немедленно сохраните приведённые ниже коды восстановления в безопасном автономном месте."
+
+#: includes/admin.php:397
+msgid "TOTP is not enabled for any user."
+msgstr "TOTP не включён ни для одного пользователя."
+
+#: includes/admin.php:160 includes/admin.php:167
+msgid "TOTP is not enabled for this user."
+msgstr "TOTP не включён для этого пользователя."
+
+#: includes/admin.php:376
+msgid "TOTP two-factor authentication"
+msgstr "Двухфакторная аутентификация TOTP"
+
+#: includes/admin.php:261
+msgid "Trusted proxy IP/CIDR"
+msgstr "IP/CIDR доверенного прокси"
+
+#: includes/admin.php:276 includes/admin.php:287
+msgid "Type"
+msgstr "Тип"
+
+#: includes/admin.php:303
+msgid "Unlock"
+msgstr "Разблокировать"
+
+#: includes/admin.php:277 includes/admin.php:384 includes/admin.php:395 includes/admin.php:460
+msgid "User"
+msgstr "Пользователь"
+
+#: includes/admin.php:445
+msgid "User (exact)"
+msgstr "Пользователь (точное совпадение)"
+
+#: includes/admin.php:265
+msgid "User allowlist"
+msgstr "Список разрешённых пользователей"
+
+#: includes/admin.php:264
+msgid "User blocklist"
+msgstr "Список блокируемых пользователей"
+
+#: includes/core.php:644
+msgid "User is blocklisted"
+msgstr "Пользователь находится в списке блокировки"
+
+#: includes/core.php:646
+msgid "User is locked"
+msgstr "Пользователь заблокирован"
+
+#: includes/admin.php:360
+msgid "Verify and enable"
+msgstr "Проверить и включить"
+
+#: includes/admin.php:347
+#, php-format
+msgid "Verify TOTP for %s"
+msgstr "Проверить TOTP для %s"
+
+#: includes/admin.php:216
+msgid "Wonder Login Security"
+msgstr "Безопасность входа Wonder"
+
+#: includes/admin.php:261
+msgid "X-Forwarded-For is read only when the direct source matches this list."
+msgstr "X-Forwarded-For считывается, только если прямой источник соответствует этому списку."
